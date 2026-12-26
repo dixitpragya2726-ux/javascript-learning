@@ -5,4 +5,4 @@ const accountid = 13589
 let name = "Pragya Dixit :)"
 var x = 7
 console.log(name)
-console.table([age,accountid,name])
+console.table([age, accountid, name])
